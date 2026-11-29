@@ -1,9 +1,9 @@
 # IF-Aluno — Students and schools
 
+**Project type:** Academic project · Programming Languages II
+
 A student and school management application with a Spring Boot REST API and a
 JSF/PrimeFaces web interface.
-
-**Status:** Academic project · Programming Language 2, IFSP.
 
 [![CI](https://github.com/ErickHTF/IF-Aluno/actions/workflows/ci.yml/badge.svg)](https://github.com/ErickHTF/IF-Aluno/actions/workflows/ci.yml)
 ![Java 21](https://img.shields.io/badge/Java-21-ED8B00?logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4-6DB33F?logo=springboot&logoColor=white) ![JSF](https://img.shields.io/badge/JSF-PrimeFaces-59666C) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-13-4169E1?logo=postgresql&logoColor=white)
@@ -113,7 +113,7 @@ frontend API configuration.
 
 ## Project context
 
-Developed for the Programming Language 2 course at IFSP. The domain names and
+Developed for the Programming Languages II course at IFSP. The domain names and
 interface are in Portuguese; this README provides an English overview.
 
 No license is currently included in this repository.
